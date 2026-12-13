@@ -150,3 +150,22 @@ document.querySelectorAll("[data-scroll-text]").forEach((paragraph) => {
     window.addEventListener("scroll", updateText, { passive: true });
     updateText();
 });
+
+const projectForm = document.querySelector("#project-form");
+if (projectForm) {
+    projectForm.addEventListener("submit", (event) => {
+        event.preventDefault();
+        const data = new FormData(projectForm);
+        const subject = `Project Inquiry: ${data.get("project")}`;
+        const body = [
+            `Name: ${data.get("name")}`,
+            `Email: ${data.get("email")}`,
+            `Project type: ${data.get("project")}`,
+            `Budget: ${data.get("budget")}`,
+            "",
+            "Project details:",
+            data.get("message")
+        ].join("\n");
+        window.location.href = `mailto:ar5771703@mail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    });
+}

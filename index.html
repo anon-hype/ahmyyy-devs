@@ -30,7 +30,7 @@
 
             <div class="hero-bottom">
                 <p class="hero-intro reveal" data-reveal data-delay="350">a 3d creator driven by crafting striking and unforgettable projects</p>
-                <a class="contact-button reveal" id="contact" data-reveal data-delay="500" href="mailto:hello@jack.studio">Contact Me</a>
+                <a class="contact-button reveal" data-reveal data-delay="500" href="#contact">Contact Me</a>
             </div>
         </section>
 
@@ -75,7 +75,7 @@
             <div class="about-content">
                 <h2 class="section-heading hero-heading reveal" data-reveal data-delay="0">About me</h2>
                 <p class="about-copy" data-scroll-text>With more than five years of experience in design, i focus on branding, web design, and user experience, i truly enjoy working with businesses that aim to stand out and present their best image. Let&apos;s build something incredible together!</p>
-                <a class="contact-button" href="mailto:hello@jack.studio">Contact Me</a>
+                <a class="contact-button" href="#contact">Contact Me</a>
             </div>
         </section>
 
@@ -158,6 +158,69 @@
                         </div>
                     </div>
                 </article>
+            </div>
+        </section>
+        <section class="contact-section" id="contact">
+            <div class="contact-intro reveal" data-reveal>
+                <span class="contact-eyebrow">Start a project</span>
+                <h2 class="section-heading hero-heading">Let&apos;s create<br>something great</h2>
+            </div>
+
+            <div class="contact-layout">
+                <aside class="contact-details reveal" data-reveal>
+                    <p>Tell me what you want to create, and I&apos;ll help turn it into a clear, memorable experience.</p>
+                    <div class="contact-links">
+                        <a href="mailto:ar5771703@mail.com">
+                            <span>Email</span>
+                            ar5771703@mail.com
+                        </a>
+                        <a href="tel:+923325769425">
+                            <span>Phone</span>
+                            +923325769425
+                        </a>
+                    </div>
+                </aside>
+
+                <form class="project-form reveal" id="project-form" data-reveal>
+                    <div class="form-row">
+                        <label>
+                            <span>Your name</span>
+                            <input type="text" name="name" placeholder="Full name" required>
+                        </label>
+                        <label>
+                            <span>Email address</span>
+                            <input type="email" name="email" placeholder="you@example.com" required>
+                        </label>
+                    </div>
+                    <div class="form-row">
+                        <label>
+                            <span>Project type</span>
+                            <select name="project" required>
+                                <option value="" disabled selected>Select a service</option>
+                                <option>3D Modeling</option>
+                                <option>Rendering</option>
+                                <option>Motion Design</option>
+                                <option>Branding</option>
+                                <option>Web Design</option>
+                            </select>
+                        </label>
+                        <label>
+                            <span>Budget range</span>
+                            <select name="budget" required>
+                                <option value="" disabled selected>Select budget</option>
+                                <option>$500 - $1,000</option>
+                                <option>$1,000 - $3,000</option>
+                                <option>$3,000 - $5,000</option>
+                                <option>$5,000+</option>
+                            </select>
+                        </label>
+                    </div>
+                    <label>
+                        <span>Project details</span>
+                        <textarea name="message" rows="5" placeholder="Describe your idea, goals, timeline, and any references..." required></textarea>
+                    </label>
+                    <button class="contact-button form-submit" type="submit">Send Inquiry</button>
+                </form>
             </div>
         </section>
     </main>
