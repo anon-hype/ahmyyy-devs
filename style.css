@@ -144,18 +144,18 @@ img { display: block; max-width: 100%; }
 .object-right { width: 130px; bottom: 8%; right: 3%; }
 
 .services {
-    background: #fff;
-    color: var(--background);
+    background: linear-gradient(135deg, #0c0c0c 0%, #170d20 52%, #351044 100%);
+    color: var(--text);
     border-radius: 40px 40px 0 0;
     padding: 5rem 1.25rem;
 }
-.services-heading { margin-bottom: 4rem; color: var(--background); }
+.services-heading { margin-bottom: 4rem; color: var(--text); }
 .service-list { max-width: 64rem; margin: 0 auto; }
-.service-item { display: grid; grid-template-columns: 1fr 2fr; align-items: start; gap: 1.25rem; padding: 2rem 0; border-bottom: 1px solid rgba(12, 12, 12, 0.15); }
-.service-item:first-child { border-top: 1px solid rgba(12, 12, 12, 0.15); }
+.service-item { display: grid; grid-template-columns: 1fr 2fr; align-items: start; gap: 1.25rem; padding: 2rem 0; border-bottom: 1px solid rgba(215, 226, 234, 0.2); }
+.service-item:first-child { border-top: 1px solid rgba(215, 226, 234, 0.2); }
 .service-number { font-size: clamp(3rem, 10vw, 140px); line-height: 0.9; font-weight: 900; }
 .service-copy h3 { margin-bottom: 0.5rem; font-size: clamp(1rem, 2.2vw, 2.1rem); font-weight: 500; line-height: 1.1; text-transform: uppercase; }
-.service-copy p { max-width: 42rem; color: rgba(12, 12, 12, 0.6); font-size: clamp(0.85rem, 1.6vw, 1.25rem); font-weight: 300; line-height: 1.7; }
+.service-copy p { max-width: 42rem; color: rgba(215, 226, 234, 0.72); font-size: clamp(0.85rem, 1.6vw, 1.25rem); font-weight: 300; line-height: 1.7; }
 
 .projects {
     position: relative;
@@ -217,19 +217,19 @@ img { display: block; max-width: 100%; }
 .project-form select,
 .project-form textarea {
     width: 100%;
-    border: 0;
-    border-bottom: 1px solid rgba(12, 12, 12, 0.28);
+    border: 1px solid rgba(12, 12, 12, 0.28);
     border-radius: 0;
-    background: transparent;
+    background: rgba(255, 255, 255, 0.4);
     color: var(--background);
     font-family: "Kanit", sans-serif;
     font-size: 1rem;
+    padding: 0 0.9rem;
     outline: none;
     transition: border-color 200ms ease;
 }
 .project-form input,
 .project-form select { height: 52px; }
-.project-form textarea { resize: vertical; min-height: 120px; padding-top: 0.8rem; }
+.project-form textarea { resize: vertical; min-height: 120px; padding: 0.8rem 0.9rem; }
 .project-form input:focus,
 .project-form select:focus,
 .project-form textarea:focus { border-color: #7621b0; }
@@ -296,7 +296,6 @@ img { display: block; max-width: 100%; }
     .project-top { grid-template-columns: auto 1fr; }
     .live-button { grid-column: 2; justify-self: start; padding: 0.55rem 1.25rem; font-size: 0.72rem; }
     .project-title h3 { font-size: 1.1rem; }
-    .contact-section { border-radius: 40px 40px 0 0; }
     .contact-layout { grid-template-columns: 1fr; }
     .form-row { grid-template-columns: 1fr; }
 }
